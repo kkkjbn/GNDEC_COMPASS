@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:08:20.487Z",
+  "generatedAt": "2026-12-04T21:08:29.272Z",
   "count": 2766,
   "entries": [
     {
@@ -20868,10 +20868,10 @@
     },
     {
       "t": "syllabus",
-      "id": "syl-study-scheme-2024-bba",
-      "title": "Study Scheme 2024 BBA",
+      "id": "syl-bba-study-scheme-2024-onwards",
+      "title": "BBA STUDY SCHEME 2024&ONWARDS",
       "sub": "Business Administration (BBA) · Not stated · Scheme 2024",
-      "to": "#/study?tab=syllabus&q=Study%20Scheme%202024%20BBA",
+      "to": "#/study?tab=syllabus&q=BBA%20STUDY%20SCHEME%202024%26ONWARDS",
       "k": "BBA Not stated 2024"
     },
     {

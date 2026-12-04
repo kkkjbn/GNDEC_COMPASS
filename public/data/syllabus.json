@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:08:20.487Z",
+  "generatedAt": "2026-12-04T21:08:29.272Z",
   "documents": [
     {
       "id": "syl-ss-and-syllabus-sem1-2-dec-2025-unsigned",
@@ -303,7 +303,7 @@
       "sourcePage": "MBA"
     },
     {
-      "id": "syl-study-scheme-2024-bba",
+      "id": "syl-bba-study-scheme-2024-onwards",
       "code": "BBA",
       "branch": "BBA",
       "branchName": "Business Administration (BBA)",
@@ -311,9 +311,9 @@
       "semesters": [],
       "semester": "Not stated",
       "scheme": "2024",
-      "title": "Study Scheme 2024 BBA",
-      "file": "Study Scheme 2024 BBA",
-      "url": "https://mba.gndec.ac.in/sites/default/files/Study%20Scheme%202024%20BBA.pdf",
+      "title": "BBA STUDY SCHEME 2024&ONWARDS",
+      "file": "BBA STUDY SCHEME 2024&ONWARDS",
+      "url": "https://mba.gndec.ac.in/sites/default/files/BBA%20STUDY%20SCHEME%202024%26ONWARDS.pdf",
       "sourcePage": "MBA"
     },
     {
