@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T23:26:10.343Z",
-  "count": 4395,
+  "generatedAt": "2026-12-11T15:41:47.630Z",
+  "count": 4394,
   "entries": [
     {
       "t": "page",
@@ -33508,6 +33508,110 @@
     },
     {
       "t": "notice",
+      "id": "gndec-homepage-187310a985362af06ec8",
+      "title": "FELICITATIONS",
+      "sub": "general · December 11, 2026",
+      "to": "#/notices/gndec-homepage-187310a985362af06ec8",
+      "k": "general  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-homepage-d600330e73ed72b8f94d",
+      "title": "Address by Prominent Personalities",
+      "sub": "general · December 11, 2026",
+      "to": "#/notices/gndec-homepage-d600330e73ed72b8f94d",
+      "k": "general  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-d0ca2cc9b6cd75142f5f",
+      "title": "Change of Examination Venue for Engineering Graphics and Design (2018 Scheme)",
+      "sub": "exam · December 10, 2026",
+      "to": "#/notices/gndec-erp-notice-board-d0ca2cc9b6cd75142f5f",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-homepage-2e4679eec6166a237380",
+      "title": "Tender Notice/s for Computers and Gym Machines",
+      "sub": "general · December 7, 2026",
+      "to": "#/notices/gndec-homepage-2e4679eec6166a237380",
+      "k": "general  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-865a3757282239fa7275",
+      "title": "Open elective-II choice notice with Syllabus for session Jan-June 2027",
+      "sub": "general · December 4, 2026",
+      "to": "#/notices/gndec-erp-notice-board-865a3757282239fa7275",
+      "k": "general administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-45d3e06da344335359b2",
+      "title": "Instructions for ESE Nov-2026",
+      "sub": "general · December 3, 2026",
+      "to": "#/notices/gndec-erp-notice-board-45d3e06da344335359b2",
+      "k": "general coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-39ae5ae6d973e246ca47",
+      "title": "Admit Card for the End Semester Examination Nov-2026",
+      "sub": "exam · December 3, 2026",
+      "to": "#/notices/gndec-erp-notice-board-39ae5ae6d973e246ca47",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-83353d0f743d7cff57f5",
+      "title": "Final date sheet for End Semester Examinations Nov -2026",
+      "sub": "exam · December 2, 2026",
+      "to": "#/notices/gndec-erp-notice-board-83353d0f743d7cff57f5",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-8abfc8dda3c432c9c4ef",
+      "title": "2026 Admissions ID Passwords University",
+      "sub": "admission · December 1, 2026",
+      "to": "#/notices/gndec-erp-notice-board-8abfc8dda3c432c9c4ef",
+      "k": "admission administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-bff6f4c8882663eb1e6f",
+      "title": "Provisional Date Sheet for End-Semester Examinations – November 2026",
+      "sub": "exam · November 28, 2026",
+      "to": "#/notices/gndec-erp-notice-board-bff6f4c8882663eb1e6f",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-ae19a9a50a3040fbccab",
+      "title": "Examination Form Schedule (Regular & Reappear) – Nov-2026",
+      "sub": "exam · November 23, 2026",
+      "to": "#/notices/gndec-erp-notice-board-ae19a9a50a3040fbccab",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-b9e0096b0184b0cc5861",
+      "title": "Struck_off_Notice 45_12.11.26",
+      "sub": "admin · November 12, 2026",
+      "to": "#/notices/gndec-erp-notice-board-b9e0096b0184b0cc5861",
+      "k": "admin administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-fb2f41af3d6f46963bb6",
+      "title": "Struck_off_Notice_44_25.07.26",
+      "sub": "admin · November 12, 2026",
+      "to": "#/notices/gndec-erp-notice-board-fb2f41af3d6f46963bb6",
+      "k": "admin administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
       "id": "gndec-homepage-ca65afaa7ca801d7a009",
       "title": "CMC QUOTATION INVITING NOTICE",
       "sub": "general · November 8, 2026",
@@ -33532,14 +33636,6 @@
     },
     {
       "t": "notice",
-      "id": "gndec-homepage-932028574fe71703f6d4",
-      "title": "AICTE VAANI Sponsored workshop from 19-21 Nov 2026 by IT Department on ਪੰਜਾਬ ਵਿਚ ਸਮਾਰਟ ਏਆਈ ਅਧਾਰਿਤ ਐਗਰੋ ਫੂਡ ਪ੍ਰਣਾਲੀਆਂ",
-      "sub": "event · October 24, 2026",
-      "to": "#/notices/gndec-homepage-932028574fe71703f6d4",
-      "k": "event  GNDEC homepage"
-    },
-    {
-      "t": "notice",
       "id": "gndec-homepage-376a23227ac1d8c1d31f",
       "title": "Notice Board",
       "sub": "general · October 24, 2026",
@@ -33561,30 +33657,6 @@
       "sub": "admin · October 24, 2026",
       "to": "#/notices/gndec-homepage-ba1198e8dd1771d179c9",
       "k": "admin  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-dd273ace53074bf51006",
-      "title": "12th International Conference on Advancements and Futuristic Trends in Mechanical and Materials Engineering",
-      "sub": "event · October 24, 2026",
-      "to": "#/notices/gndec-homepage-dd273ace53074bf51006",
-      "k": "event  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-187310a985362af06ec8",
-      "title": "FELICITATIONS",
-      "sub": "general · October 24, 2026",
-      "to": "#/notices/gndec-homepage-187310a985362af06ec8",
-      "k": "general  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-d600330e73ed72b8f94d",
-      "title": "Address by Prominent Personalities",
-      "sub": "general · October 24, 2026",
-      "to": "#/notices/gndec-homepage-d600330e73ed72b8f94d",
-      "k": "general  GNDEC homepage"
     },
     {
       "t": "notice",
@@ -33657,86 +33729,6 @@
       "sub": "exam · September 8, 2026",
       "to": "#/notices/gndec-erp-notice-board-00a3326c5e9c9a4bfe54",
       "k": "exam coe_office GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-c8a42f38584d0ae20dc5",
-      "title": "RE-OPENING OF ONLINE REGISTRATION PROCESS FOR THE COURSE(S) DETENTION (JULY-DEC, 2026)",
-      "sub": "admin · September 2, 2026",
-      "to": "#/notices/gndec-erp-notice-board-c8a42f38584d0ae20dc5",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-fd4a1f10997cc6146763",
-      "title": "Examination form filling process of Makeup Examination May-2026",
-      "sub": "exam · September 2, 2026",
-      "to": "#/notices/gndec-erp-notice-board-fd4a1f10997cc6146763",
-      "k": "exam coe_office GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-0fe40e75603dbdeba31f",
-      "title": "Schedule for End Semester Makeup Examination May-2026.",
-      "sub": "exam · September 2, 2026",
-      "to": "#/notices/gndec-erp-notice-board-0fe40e75603dbdeba31f",
-      "k": "exam coe_office GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-16233dcd3495ec3a7520",
-      "title": "Original Documents Collection Notice for Newly Admitted UG/PG Students in 2026",
-      "sub": "admin · August 25, 2026",
-      "to": "#/notices/gndec-erp-notice-board-16233dcd3495ec3a7520",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-14d22324fc6a8592e745",
-      "title": "ID Cards Final Notice 2026",
-      "sub": "admin · August 18, 2026",
-      "to": "#/notices/gndec-erp-notice-board-14d22324fc6a8592e745",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-ae3c2e921e4ef029dedd",
-      "title": "Original Documents Uploading Notice 2026",
-      "sub": "admin · August 18, 2026",
-      "to": "#/notices/gndec-erp-notice-board-ae3c2e921e4ef029dedd",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-025d7ffdc0977932c97f",
-      "title": "Readmission_Notice 12_04.08.26",
-      "sub": "admin · August 4, 2026",
-      "to": "#/notices/gndec-erp-notice-board-025d7ffdc0977932c97f",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-ebb5efd3cffb18b5f6e3",
-      "title": "Struck_off_Notice_43_25.07.26.pdf",
-      "sub": "admin · July 28, 2026",
-      "to": "#/notices/gndec-erp-notice-board-ebb5efd3cffb18b5f6e3",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-a5bcc5756285fc474231",
-      "title": "Six Months Progress Presentation of Ms. Ritu, PhD. Regd. No.1903009, URN 1935251",
-      "sub": "general · July 28, 2026",
-      "to": "#/notices/gndec-erp-notice-board-a5bcc5756285fc474231",
-      "k": "general administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-5419b59fc9cd931dc978",
-      "title": "Notice regarding classes of Odd Semester",
-      "sub": "general · July 23, 2026",
-      "to": "#/notices/gndec-erp-notice-board-5419b59fc9cd931dc978",
-      "k": "general administrator GNDEC ERP Notice Board"
     },
     {
       "t": "syllabus",
