@@ -1,26 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:41:47.630Z",
+  "generatedAt": "2026-12-12T09:54:36.926Z",
   "notices": [
-    {
-      "id": "gndec-homepage-187310a985362af06ec8",
-      "title": "FELICITATIONS",
-      "date": "2026-12-11",
-      "displayDate": "December 11, 2026",
-      "url": "https://gndec.ac.in/sites/default/files/fel26.pdf",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
-    },
-    {
-      "id": "gndec-homepage-d600330e73ed72b8f94d",
-      "title": "Address by Prominent Personalities",
-      "date": "2026-12-11",
-      "displayDate": "December 11, 2026",
-      "url": "https://gndec.ac.in/gallery/index.php?/category/37",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
-    },
     {
       "id": "gndec-erp-notice-board-d0ca2cc9b6cd75142f5f",
       "title": "Change of Examination Venue for Engineering Graphics and Design (2018 Scheme)",
@@ -130,16 +110,6 @@
       "author": "administrator",
       "source": "GNDEC ERP Notice Board",
       "kind": "admin"
-    },
-    {
-      "id": "gndec-homepage-ca65afaa7ca801d7a009",
-      "title": "CMC QUOTATION INVITING NOTICE",
-      "date": "2026-11-08",
-      "displayDate": "November 8, 2026",
-      "url": "https://gndec.ac.in/?q=node/591",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
     },
     {
       "id": "gndec-erp-notice-board-6fd33a82b0a2ff6730f7",

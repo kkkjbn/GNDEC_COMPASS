@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:41:47.630Z",
-  "count": 4394,
+  "generatedAt": "2026-12-12T09:54:36.926Z",
+  "count": 4391,
   "entries": [
     {
       "t": "page",
@@ -33508,22 +33508,6 @@
     },
     {
       "t": "notice",
-      "id": "gndec-homepage-187310a985362af06ec8",
-      "title": "FELICITATIONS",
-      "sub": "general · December 11, 2026",
-      "to": "#/notices/gndec-homepage-187310a985362af06ec8",
-      "k": "general  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-d600330e73ed72b8f94d",
-      "title": "Address by Prominent Personalities",
-      "sub": "general · December 11, 2026",
-      "to": "#/notices/gndec-homepage-d600330e73ed72b8f94d",
-      "k": "general  GNDEC homepage"
-    },
-    {
-      "t": "notice",
       "id": "gndec-erp-notice-board-d0ca2cc9b6cd75142f5f",
       "title": "Change of Examination Venue for Engineering Graphics and Design (2018 Scheme)",
       "sub": "exam · December 10, 2026",
@@ -33609,14 +33593,6 @@
       "sub": "admin · November 12, 2026",
       "to": "#/notices/gndec-erp-notice-board-fb2f41af3d6f46963bb6",
       "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-ca65afaa7ca801d7a009",
-      "title": "CMC QUOTATION INVITING NOTICE",
-      "sub": "general · November 8, 2026",
-      "to": "#/notices/gndec-homepage-ca65afaa7ca801d7a009",
-      "k": "general  GNDEC homepage"
     },
     {
       "t": "notice",
