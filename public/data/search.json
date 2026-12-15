@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T14:51:25.880Z",
-  "count": 4391,
+  "generatedAt": "2026-12-15T14:24:23.952Z",
+  "count": 4392,
   "entries": [
     {
       "t": "page",
@@ -34017,6 +34017,14 @@
       "sub": "Question bank · IT department",
       "to": "#/study?tab=notes&q=Advanced%20Web%20Technologies%20(DEIT-14516)",
       "k": "Advanced Web Technologies (DEIT-14516)"
+    },
+    {
+      "t": "notes",
+      "id": "qb-date-sheet-for-the-external-practical-examination-tr-101-and-tr-102",
+      "title": "Date sheet for the external practical Examination TR-101 and TR-102",
+      "sub": "Question bank · IT department",
+      "to": "#/study?tab=notes&q=Date%20sheet%20for%20the%20external%20practical%20Examination%20TR-101%20and%20TR-102",
+      "k": "Date sheet for the external practical Examination TR-101 and TR-102"
     },
     {
       "t": "notes",
