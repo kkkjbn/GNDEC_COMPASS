@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:51:44.770Z",
+  "generatedAt": "2026-12-18T13:17:15.461Z",
   "count": 4392,
   "entries": [
     {
@@ -33508,6 +33508,14 @@
     },
     {
       "t": "notice",
+      "id": "gndec-erp-notice-board-22fdcc5d19d1ba23ced8",
+      "title": "Shift of venue for the examinations to be held on 21.12.2026 (C1E &C3E)",
+      "sub": "exam · December 18, 2026",
+      "to": "#/notices/gndec-erp-notice-board-22fdcc5d19d1ba23ced8",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
       "id": "gndec-erp-notice-board-d0ca2cc9b6cd75142f5f",
       "title": "Change of Examination Venue for Engineering Graphics and Design (2018 Scheme)",
       "sub": "exam · December 10, 2026",
@@ -33696,14 +33704,6 @@
       "title": "Venue and Timing of Makeup Examination May-2026",
       "sub": "exam · September 9, 2026",
       "to": "#/notices/gndec-erp-notice-board-a31a453e6d937c087674",
-      "k": "exam coe_office GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-00a3326c5e9c9a4bfe54",
-      "title": "Final date sheet for Makeup Examinations May -2026",
-      "sub": "exam · September 8, 2026",
-      "to": "#/notices/gndec-erp-notice-board-00a3326c5e9c9a4bfe54",
       "k": "exam coe_office GNDEC ERP Notice Board"
     },
     {
