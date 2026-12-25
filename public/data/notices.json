@@ -1,6 +1,96 @@
 {
-  "generatedAt": "2026-12-19T21:38:52.637Z",
+  "generatedAt": "2026-12-25T06:53:14.268Z",
   "notices": [
+    {
+      "id": "gndec-homepage-4d1c7d9092321ae6aa5b",
+      "title": "Fee Notice Jan. - Jun., 2027 (All Branches)",
+      "date": "2026-12-24",
+      "displayDate": "December 24, 2026",
+      "url": "https://gndec.ac.in/?q=fee_notice",
+      "author": "",
+      "source": "GNDEC homepage",
+      "kind": "admin"
+    },
+    {
+      "id": "gndec-homepage-3e3afab9e1cff6f295a3",
+      "title": "Fee Notice Jan. - Jun., 2027 (B. Architecture)",
+      "date": "2026-12-24",
+      "displayDate": "December 24, 2026",
+      "url": "https://gndec.ac.in/sites/default/files/FNARCH27JAN.pdf",
+      "author": "",
+      "source": "GNDEC homepage",
+      "kind": "admin"
+    },
+    {
+      "id": "gndec-erp-notice-board-3e8a45e4501a2c96c42b",
+      "title": "Fee Notice Jan. - Jun., 2027 (All Branches and B. Architecture)",
+      "date": "2026-12-24",
+      "displayDate": "December 24, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/fee-notice-jan-jun-2027-all-branches-and-b-architecture",
+      "author": "administrator",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "admin"
+    },
+    {
+      "id": "gndec-erp-notice-board-fa7bf237f6cfc746e7f3",
+      "title": "Struck_off_Notice 46_18.11.26",
+      "date": "2026-12-24",
+      "displayDate": "December 24, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/struck-off-notice-46-181126",
+      "author": "administrator",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "admin"
+    },
+    {
+      "id": "gndec-erp-notice-board-8233941410fed5814686",
+      "title": "Struck_off_Notice 47_24.12.26",
+      "date": "2026-12-24",
+      "displayDate": "December 24, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/struck-off-notice-47-241226",
+      "author": "administrator",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "admin"
+    },
+    {
+      "id": "gndec-homepage-e51db5ca3248617bf41b",
+      "title": "Tender Notice/s for Computers and Gym Machines (Last date extended up to 28.12.2026)",
+      "date": "2026-12-22",
+      "displayDate": "December 22, 2026",
+      "url": "https://gndec.ac.in/tenders",
+      "author": "",
+      "source": "GNDEC homepage",
+      "kind": "general"
+    },
+    {
+      "id": "gndec-erp-notice-board-8fe79b42278081728f0a",
+      "title": "Merger of Examination Centres for End Semester Examinations Nov 2026",
+      "date": "2026-12-21",
+      "displayDate": "December 21, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/merger-of-examination-centres-for-end-semester-examinations-nov-2026",
+      "author": "coe_office",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "exam"
+    },
+    {
+      "id": "gndec-homepage-03b408ca8a9840bcc16e",
+      "title": "Notice and Complaint Form regarding Caste Based Discrimination",
+      "date": "2026-12-20",
+      "displayDate": "December 20, 2026",
+      "url": "https://gndec.ac.in/?q=node/435",
+      "author": "",
+      "source": "GNDEC homepage",
+      "kind": "general"
+    },
+    {
+      "id": "gndec-homepage-376a23227ac1d8c1d31f",
+      "title": "Notice Board",
+      "date": "2026-12-20",
+      "displayDate": "December 20, 2026",
+      "url": "https://erp.gndec.ac.in/notice",
+      "author": "",
+      "source": "GNDEC homepage",
+      "kind": "general"
+    },
     {
       "id": "gndec-erp-notice-board-22fdcc5d19d1ba23ced8",
       "title": "Shift of venue for the examinations to be held on 21.12.2026 (C1E &C3E)",
@@ -20,16 +110,6 @@
       "author": "coe_office",
       "source": "GNDEC ERP Notice Board",
       "kind": "exam"
-    },
-    {
-      "id": "gndec-homepage-2e4679eec6166a237380",
-      "title": "Tender Notice/s for Computers and Gym Machines",
-      "date": "2026-12-07",
-      "displayDate": "December 7, 2026",
-      "url": "https://gndec.ac.in/tenders",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
     },
     {
       "id": "gndec-erp-notice-board-865a3757282239fa7275",
@@ -132,46 +212,6 @@
       "kind": "exam"
     },
     {
-      "id": "gndec-homepage-03b408ca8a9840bcc16e",
-      "title": "Notice and Complaint Form regarding Caste Based Discrimination",
-      "date": "2026-10-24",
-      "displayDate": "October 24, 2026",
-      "url": "https://gndec.ac.in/?q=node/435",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
-    },
-    {
-      "id": "gndec-homepage-376a23227ac1d8c1d31f",
-      "title": "Notice Board",
-      "date": "2026-10-24",
-      "displayDate": "October 24, 2026",
-      "url": "https://erp.gndec.ac.in/notice",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
-    },
-    {
-      "id": "gndec-homepage-65e9426e520a1ff6d1a3",
-      "title": "Fee Notice Jul - Dec. 2026 (All Branches)",
-      "date": "2026-10-24",
-      "displayDate": "October 24, 2026",
-      "url": "https://gndec.ac.in/?q=fee_notice",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "admin"
-    },
-    {
-      "id": "gndec-homepage-ba1198e8dd1771d179c9",
-      "title": "Fee Notice Jul - Dec 2026 (B. Architecture)",
-      "date": "2026-10-24",
-      "displayDate": "October 24, 2026",
-      "url": "https://gndec.ac.in/sites/default/files/fnbarchjul26.pdf",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "admin"
-    },
-    {
       "id": "gndec-erp-notice-board-f84947ba5dead75d807b",
       "title": "Reminder Pending Original Documents Admissions 2026",
       "date": "2026-10-23",
@@ -210,46 +250,6 @@
       "author": "administrator",
       "source": "GNDEC ERP Notice Board",
       "kind": "admin"
-    },
-    {
-      "id": "gndec-erp-notice-board-b2046a5306f88b4baeff",
-      "title": "ID Cards Warning Notice 2026",
-      "date": "2026-09-16",
-      "displayDate": "September 16, 2026",
-      "url": "https://erp.gndec.ac.in/noticeboard/id-cards-warning-notice-2026",
-      "author": "administrator",
-      "source": "GNDEC ERP Notice Board",
-      "kind": "admin"
-    },
-    {
-      "id": "gndec-erp-notice-board-0ba7f97eeeceba0ae1b4",
-      "title": "Final ID Card Notice & Pendancy List 2026",
-      "date": "2026-09-10",
-      "displayDate": "September 10, 2026",
-      "url": "https://erp.gndec.ac.in/noticeboard/final-id-card-notice-pendancy-list-2026",
-      "author": "administrator",
-      "source": "GNDEC ERP Notice Board",
-      "kind": "admin"
-    },
-    {
-      "id": "gndec-erp-notice-board-546a40717d6df939bfb4",
-      "title": "Revised Notice for Students regarding PMS Scholarship 2026-27",
-      "date": "2026-09-09",
-      "displayDate": "September 9, 2026",
-      "url": "https://erp.gndec.ac.in/noticeboard/revised-notice-for-students-regarding-pms-scholarship-2026-27",
-      "author": "administrator",
-      "source": "GNDEC ERP Notice Board",
-      "kind": "admin"
-    },
-    {
-      "id": "gndec-erp-notice-board-a31a453e6d937c087674",
-      "title": "Venue and Timing of Makeup Examination May-2026",
-      "date": "2026-09-09",
-      "displayDate": "September 9, 2026",
-      "url": "https://erp.gndec.ac.in/noticeboard/venue-and-timing-of-makeup-examination-may-2026",
-      "author": "coe_office",
-      "source": "GNDEC ERP Notice Board",
-      "kind": "exam"
     }
   ],
   "holidays": [
@@ -606,6 +606,16 @@
   ],
   "exams": [
     {
+      "id": "gndec-erp-notice-board-8fe79b42278081728f0a",
+      "title": "Merger of Examination Centres for End Semester Examinations Nov 2026",
+      "date": "2026-12-21",
+      "displayDate": "December 21, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/merger-of-examination-centres-for-end-semester-examinations-nov-2026",
+      "author": "coe_office",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "exam"
+    },
+    {
       "id": "gndec-erp-notice-board-22fdcc5d19d1ba23ced8",
       "title": "Shift of venue for the examinations to be held on 21.12.2026 (C1E &C3E)",
       "date": "2026-12-18",
@@ -671,16 +681,6 @@
       "date": "2026-11-06",
       "displayDate": "November 6, 2026",
       "url": "https://erp.gndec.ac.in/noticeboard/tentative-date-sheet-for-end-semester-examinations-%E2%80%93-november-2026",
-      "author": "coe_office",
-      "source": "GNDEC ERP Notice Board",
-      "kind": "exam"
-    },
-    {
-      "id": "gndec-erp-notice-board-a31a453e6d937c087674",
-      "title": "Venue and Timing of Makeup Examination May-2026",
-      "date": "2026-09-09",
-      "displayDate": "September 9, 2026",
-      "url": "https://erp.gndec.ac.in/noticeboard/venue-and-timing-of-makeup-examination-may-2026",
       "author": "coe_office",
       "source": "GNDEC ERP Notice Board",
       "kind": "exam"

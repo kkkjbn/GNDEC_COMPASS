@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:38:52.637Z",
+  "generatedAt": "2026-12-25T06:53:14.268Z",
   "count": 4392,
   "entries": [
     {
@@ -33508,6 +33508,78 @@
     },
     {
       "t": "notice",
+      "id": "gndec-homepage-4d1c7d9092321ae6aa5b",
+      "title": "Fee Notice Jan. - Jun., 2027 (All Branches)",
+      "sub": "admin · December 24, 2026",
+      "to": "#/notices/gndec-homepage-4d1c7d9092321ae6aa5b",
+      "k": "admin  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-homepage-3e3afab9e1cff6f295a3",
+      "title": "Fee Notice Jan. - Jun., 2027 (B. Architecture)",
+      "sub": "admin · December 24, 2026",
+      "to": "#/notices/gndec-homepage-3e3afab9e1cff6f295a3",
+      "k": "admin  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-3e8a45e4501a2c96c42b",
+      "title": "Fee Notice Jan. - Jun., 2027 (All Branches and B. Architecture)",
+      "sub": "admin · December 24, 2026",
+      "to": "#/notices/gndec-erp-notice-board-3e8a45e4501a2c96c42b",
+      "k": "admin administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-fa7bf237f6cfc746e7f3",
+      "title": "Struck_off_Notice 46_18.11.26",
+      "sub": "admin · December 24, 2026",
+      "to": "#/notices/gndec-erp-notice-board-fa7bf237f6cfc746e7f3",
+      "k": "admin administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-8233941410fed5814686",
+      "title": "Struck_off_Notice 47_24.12.26",
+      "sub": "admin · December 24, 2026",
+      "to": "#/notices/gndec-erp-notice-board-8233941410fed5814686",
+      "k": "admin administrator GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-homepage-e51db5ca3248617bf41b",
+      "title": "Tender Notice/s for Computers and Gym Machines (Last date extended up to 28.12.2026)",
+      "sub": "general · December 22, 2026",
+      "to": "#/notices/gndec-homepage-e51db5ca3248617bf41b",
+      "k": "general  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-erp-notice-board-8fe79b42278081728f0a",
+      "title": "Merger of Examination Centres for End Semester Examinations Nov 2026",
+      "sub": "exam · December 21, 2026",
+      "to": "#/notices/gndec-erp-notice-board-8fe79b42278081728f0a",
+      "k": "exam coe_office GNDEC ERP Notice Board"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-homepage-03b408ca8a9840bcc16e",
+      "title": "Notice and Complaint Form regarding Caste Based Discrimination",
+      "sub": "general · December 20, 2026",
+      "to": "#/notices/gndec-homepage-03b408ca8a9840bcc16e",
+      "k": "general  GNDEC homepage"
+    },
+    {
+      "t": "notice",
+      "id": "gndec-homepage-376a23227ac1d8c1d31f",
+      "title": "Notice Board",
+      "sub": "general · December 20, 2026",
+      "to": "#/notices/gndec-homepage-376a23227ac1d8c1d31f",
+      "k": "general  GNDEC homepage"
+    },
+    {
+      "t": "notice",
       "id": "gndec-erp-notice-board-22fdcc5d19d1ba23ced8",
       "title": "Shift of venue for the examinations to be held on 21.12.2026 (C1E &C3E)",
       "sub": "exam · December 18, 2026",
@@ -33521,14 +33593,6 @@
       "sub": "exam · December 10, 2026",
       "to": "#/notices/gndec-erp-notice-board-d0ca2cc9b6cd75142f5f",
       "k": "exam coe_office GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-2e4679eec6166a237380",
-      "title": "Tender Notice/s for Computers and Gym Machines",
-      "sub": "general · December 7, 2026",
-      "to": "#/notices/gndec-homepage-2e4679eec6166a237380",
-      "k": "general  GNDEC homepage"
     },
     {
       "t": "notice",
@@ -33612,38 +33676,6 @@
     },
     {
       "t": "notice",
-      "id": "gndec-homepage-03b408ca8a9840bcc16e",
-      "title": "Notice and Complaint Form regarding Caste Based Discrimination",
-      "sub": "general · October 24, 2026",
-      "to": "#/notices/gndec-homepage-03b408ca8a9840bcc16e",
-      "k": "general  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-376a23227ac1d8c1d31f",
-      "title": "Notice Board",
-      "sub": "general · October 24, 2026",
-      "to": "#/notices/gndec-homepage-376a23227ac1d8c1d31f",
-      "k": "general  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-65e9426e520a1ff6d1a3",
-      "title": "Fee Notice Jul - Dec. 2026 (All Branches)",
-      "sub": "admin · October 24, 2026",
-      "to": "#/notices/gndec-homepage-65e9426e520a1ff6d1a3",
-      "k": "admin  GNDEC homepage"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-ba1198e8dd1771d179c9",
-      "title": "Fee Notice Jul - Dec 2026 (B. Architecture)",
-      "sub": "admin · October 24, 2026",
-      "to": "#/notices/gndec-homepage-ba1198e8dd1771d179c9",
-      "k": "admin  GNDEC homepage"
-    },
-    {
-      "t": "notice",
       "id": "gndec-erp-notice-board-f84947ba5dead75d807b",
       "title": "Reminder Pending Original Documents Admissions 2026",
       "sub": "admin · October 23, 2026",
@@ -33673,38 +33705,6 @@
       "sub": "admin · September 22, 2026",
       "to": "#/notices/gndec-erp-notice-board-9f2f7ad280d5955ce69d",
       "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-b2046a5306f88b4baeff",
-      "title": "ID Cards Warning Notice 2026",
-      "sub": "admin · September 16, 2026",
-      "to": "#/notices/gndec-erp-notice-board-b2046a5306f88b4baeff",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-0ba7f97eeeceba0ae1b4",
-      "title": "Final ID Card Notice & Pendancy List 2026",
-      "sub": "admin · September 10, 2026",
-      "to": "#/notices/gndec-erp-notice-board-0ba7f97eeeceba0ae1b4",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-546a40717d6df939bfb4",
-      "title": "Revised Notice for Students regarding PMS Scholarship 2026-27",
-      "sub": "admin · September 9, 2026",
-      "to": "#/notices/gndec-erp-notice-board-546a40717d6df939bfb4",
-      "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-erp-notice-board-a31a453e6d937c087674",
-      "title": "Venue and Timing of Makeup Examination May-2026",
-      "sub": "exam · September 9, 2026",
-      "to": "#/notices/gndec-erp-notice-board-a31a453e6d937c087674",
-      "k": "exam coe_office GNDEC ERP Notice Board"
     },
     {
       "t": "syllabus",
