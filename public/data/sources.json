@@ -1,265 +1,265 @@
 {
-  "generatedAt": "2026-12-27T06:24:54.042Z",
+  "generatedAt": "2026-12-27T13:53:45.443Z",
   "sources": [
     {
       "label": "Section-wise timetable (FET)",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/17_09_2026_groups_days_horizontal.html",
       "kind": "timetable",
-      "fetchedAt": "2026-12-27T06:23:50.491Z",
+      "fetchedAt": "2026-12-27T13:52:14.698Z",
       "contentHash": "1d73dcfbd3a2fe0f"
     },
     {
       "label": "Sub-section-wise timetable (FET)",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/17_09_2026_subgroups_days_horizontal.html",
       "kind": "timetable",
-      "fetchedAt": "2026-12-27T06:23:50.491Z"
+      "fetchedAt": "2026-12-27T13:52:14.698Z"
     },
     {
       "label": "Faculty timetable (FET)",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/17_09_2026_teachers_days_horizontal.html",
       "kind": "timetable",
-      "fetchedAt": "2026-12-27T06:23:50.491Z"
+      "fetchedAt": "2026-12-27T13:52:14.698Z"
     },
     {
       "label": "Room timetable (FET)",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/17_09_2026_rooms_days_horizontal.html",
       "kind": "timetable",
-      "fetchedAt": "2026-12-27T06:23:50.491Z"
+      "fetchedAt": "2026-12-27T13:52:14.698Z"
     },
     {
       "label": "Timetable index (APPSC)",
       "url": "https://appsc.gndec.ac.in/time_tables",
       "kind": "index",
-      "fetchedAt": "2026-12-27T06:23:50.491Z"
+      "fetchedAt": "2026-12-27T13:52:14.698Z"
     },
     {
       "label": "Faculty directory — Applied Science",
       "url": "https://gndec.ac.in/faculty/?deptt=1",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:52.510Z"
+      "fetchedAt": "2026-12-27T13:52:16.580Z"
     },
     {
       "label": "Faculty directory — Computer Centre",
       "url": "https://gndec.ac.in/faculty/?deptt=2",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:52.786Z"
+      "fetchedAt": "2026-12-27T13:52:16.840Z"
     },
     {
       "label": "Faculty directory — Workshops",
       "url": "https://gndec.ac.in/faculty/?deptt=3",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:53.061Z"
+      "fetchedAt": "2026-12-27T13:52:17.102Z"
     },
     {
       "label": "Faculty directory — Sports",
       "url": "https://gndec.ac.in/faculty/?deptt=4",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:53.336Z"
+      "fetchedAt": "2026-12-27T13:52:17.365Z"
     },
     {
       "label": "Faculty directory — Civil Engineering",
       "url": "https://gndec.ac.in/faculty/?deptt=14",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:53.612Z"
+      "fetchedAt": "2026-12-27T13:52:17.626Z"
     },
     {
       "label": "Faculty directory — Computer Science & Engineering",
       "url": "https://gndec.ac.in/faculty/?deptt=15",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:53.888Z"
+      "fetchedAt": "2026-12-27T13:52:17.888Z"
     },
     {
       "label": "Faculty directory — Electrical Engineering",
       "url": "https://gndec.ac.in/faculty/?deptt=16",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:54.164Z"
+      "fetchedAt": "2026-12-27T13:52:18.147Z"
     },
     {
       "label": "Faculty directory — Electronics & Communication",
       "url": "https://gndec.ac.in/faculty/?deptt=17",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:54.439Z"
+      "fetchedAt": "2026-12-27T13:52:18.407Z"
     },
     {
       "label": "Faculty directory — Information Technology",
       "url": "https://gndec.ac.in/faculty/?deptt=21",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:54.715Z"
+      "fetchedAt": "2026-12-27T13:52:18.666Z"
     },
     {
       "label": "Faculty directory — Business Administration",
       "url": "https://gndec.ac.in/faculty/?deptt=28",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:54.990Z"
+      "fetchedAt": "2026-12-27T13:52:18.924Z"
     },
     {
       "label": "Faculty directory — Computer Applications",
       "url": "https://gndec.ac.in/faculty/?deptt=29",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:55.266Z"
+      "fetchedAt": "2026-12-27T13:52:19.185Z"
     },
     {
       "label": "Faculty directory — Mechanical Engineering",
       "url": "https://gndec.ac.in/faculty/?deptt=30",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:55.543Z"
+      "fetchedAt": "2026-12-27T13:52:19.445Z"
     },
     {
       "label": "Faculty directory — Production Engineering",
       "url": "https://gndec.ac.in/faculty/?deptt=31",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:55.818Z"
+      "fetchedAt": "2026-12-27T13:52:19.706Z"
     },
     {
       "label": "Faculty directory — School of Architecture",
       "url": "https://gndec.ac.in/faculty/?deptt=99",
       "kind": "faculty",
-      "fetchedAt": "2026-12-27T06:23:56.093Z"
+      "fetchedAt": "2026-12-27T13:52:19.965Z"
     },
     {
       "label": "Public faculty directory with photos and profiles",
       "url": "https://gndec.ac.in/faculty/",
       "kind": "faculty-profiles",
-      "fetchedAt": "2026-12-27T06:23:56.094Z",
+      "fetchedAt": "2026-12-27T13:52:19.966Z",
       "count": 272
     },
     {
       "label": "Student roster — CE 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/CE%20Permanent%20Section%2015_09_2026.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:23:58.515Z",
+      "fetchedAt": "2026-12-27T13:52:23.017Z",
       "count": 127
     },
     {
       "label": "Student roster — CS 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/CS%20Permanent%20Section%2015_09_2026.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:23:59.315Z",
+      "fetchedAt": "2026-12-27T13:52:23.819Z",
       "count": 379
     },
     {
       "label": "Student roster — EC 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/EC%20Permanent%20Section%2015_09_2026.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:01.510Z",
+      "fetchedAt": "2026-12-27T13:52:26.273Z",
       "count": 128
     },
     {
       "label": "Student roster — EE 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/EE%20Permanent%20Section%2015_09_2026.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:02.679Z",
+      "fetchedAt": "2026-12-27T13:52:27.882Z",
       "count": 128
     },
     {
       "label": "Student roster — IT 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/IT%20Permanent%20Section%2015_09_2026.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:03.572Z",
+      "fetchedAt": "2026-12-27T13:52:29.026Z",
       "count": 191
     },
     {
       "label": "Student roster — ME 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/ME%20Permanent%20Section%2015_09_2026_0.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:04.494Z",
+      "fetchedAt": "2026-12-27T13:52:30.161Z",
       "count": 128
     },
     {
       "label": "Student roster — RAI 2026",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-09/RAI%20Permanent%20Section%2015_09_2026.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:05.069Z",
+      "fetchedAt": "2026-12-27T13:52:30.986Z",
       "count": 65
     },
     {
       "label": "Student roster — CE 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/CE%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:05.716Z",
+      "fetchedAt": "2026-12-27T13:52:31.869Z",
       "count": 117
     },
     {
       "label": "Student roster — CS 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/CS%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:06.927Z",
+      "fetchedAt": "2026-12-27T13:52:33.101Z",
       "count": 316
     },
     {
       "label": "Student roster — EC 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/EC%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:07.803Z",
+      "fetchedAt": "2026-12-27T13:52:33.927Z",
       "count": 95
     },
     {
       "label": "Student roster — EE 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/EE%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:08.417Z",
+      "fetchedAt": "2026-12-27T13:52:34.546Z",
       "count": 123
     },
     {
       "label": "Student roster — IT 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/IT%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:09.063Z",
+      "fetchedAt": "2026-12-27T13:52:35.419Z",
       "count": 191
     },
     {
       "label": "Student roster — ME 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/ME%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:09.660Z",
+      "fetchedAt": "2026-12-27T13:52:36.026Z",
       "count": 90
     },
     {
       "label": "Student roster — RAI 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/RAI%20Sections%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:10.232Z",
+      "fetchedAt": "2026-12-27T13:52:36.565Z",
       "count": 30
     },
     {
       "label": "Student roster — EC 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/ECBITD%20Section%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:10.818Z",
+      "fetchedAt": "2026-12-27T13:52:37.150Z",
       "count": 59
     },
     {
       "label": "Student roster — MX 2025",
       "url": "https://appsc.gndec.ac.in/sites/default/files/2026-02/MX%20Section%20sem-2%202025.pdf",
       "kind": "roster",
-      "fetchedAt": "2026-12-27T06:24:11.403Z",
+      "fetchedAt": "2026-12-27T13:52:37.701Z",
       "count": 58
     },
     {
       "label": "College notices (homepage)",
       "url": "https://gndec.ac.in/",
       "kind": "notices",
-      "fetchedAt": "2026-12-27T06:24:14.085Z",
+      "fetchedAt": "2026-12-27T13:52:57.905Z",
       "count": 25
     },
     {
       "label": "ERP notice board",
       "url": "https://erp.gndec.ac.in/notice",
       "kind": "notices",
-      "fetchedAt": "2026-12-27T06:24:14.085Z"
+      "fetchedAt": "2026-12-27T13:52:57.905Z"
     },
     {
       "label": "List of holidays 2026",
       "url": "https://gndec.ac.in/?q=holidays",
       "kind": "holidays",
-      "fetchedAt": "2026-12-27T06:24:14.291Z",
+      "fetchedAt": "2026-12-27T13:52:58.063Z",
       "count": 35
     },
     {
       "label": "Previous year papers (shared GNDEC archive)",
       "url": "https://drive.google.com/drive/folders/11ywkOKyeixCPihsCzqZDyzy2msLXxx6w",
       "kind": "papers",
-      "fetchedAt": "2026-12-27T06:24:40.644Z",
+      "fetchedAt": "2026-12-27T13:53:27.362Z",
       "count": 1600,
       "note": "Folder metadata read through the public NextLecture index; every link opens the original PDF in the shared GNDEC Drive archive."
     },
@@ -267,55 +267,55 @@
       "label": "Academics page — IT",
       "url": "https://it.gndec.ac.in/?q=academics",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:42.315Z"
+      "fetchedAt": "2026-12-27T13:53:28.998Z"
     },
     {
       "label": "Academics page — CE",
       "url": "https://ce.gndec.ac.in/?q=node/2",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:43.752Z"
+      "fetchedAt": "2026-12-27T13:53:31.289Z"
     },
     {
       "label": "Academics page — CSE",
       "url": "https://cse.gndec.ac.in/?q=node/14",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:45.423Z"
+      "fetchedAt": "2026-12-27T13:53:33.520Z"
     },
     {
       "label": "Academics page — ECE",
       "url": "https://ece.gndec.ac.in/?q=node/2",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:47.431Z"
+      "fetchedAt": "2026-12-27T13:53:35.158Z"
     },
     {
       "label": "Academics page — ME",
       "url": "https://me.gndec.ac.in/?q=node/2",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:48.891Z"
+      "fetchedAt": "2026-12-27T13:53:37.487Z"
     },
     {
       "label": "Academics page — EE",
       "url": "https://ee.gndec.ac.in/",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:50.363Z"
+      "fetchedAt": "2026-12-27T13:53:41.152Z"
     },
     {
       "label": "Academics page — MBA",
       "url": "https://mba.gndec.ac.in/?q=node/11",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:51.829Z"
+      "fetchedAt": "2026-12-27T13:53:42.847Z"
     },
     {
       "label": "Academics page — MCA",
       "url": "https://mca.gndec.ac.in/?q=node/12",
       "kind": "syllabus-index",
-      "fetchedAt": "2026-12-27T06:24:53.444Z"
+      "fetchedAt": "2026-12-27T13:53:44.340Z"
     },
     {
       "label": "Subject Question Bank — IT Department",
       "url": "https://it.gndec.ac.in/?q=sqb",
       "kind": "notes",
-      "fetchedAt": "2026-12-27T06:24:53.991Z"
+      "fetchedAt": "2026-12-27T13:53:45.388Z"
     }
   ],
   "rosterFiles": [
