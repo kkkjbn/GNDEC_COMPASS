@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:52:54.925Z",
+  "generatedAt": "2026-12-31T07:11:32.453Z",
   "notices": [
     {
       "id": "gndec-homepage-4d1c7d9092321ae6aa5b",
@@ -50,16 +50,6 @@
       "author": "administrator",
       "source": "GNDEC ERP Notice Board",
       "kind": "admin"
-    },
-    {
-      "id": "gndec-homepage-e51db5ca3248617bf41b",
-      "title": "Tender Notice/s for Computers and Gym Machines (Last date extended up to 28.12.2026)",
-      "date": "2026-12-22",
-      "displayDate": "December 22, 2026",
-      "url": "https://gndec.ac.in/tenders",
-      "author": "",
-      "source": "GNDEC homepage",
-      "kind": "general"
     },
     {
       "id": "gndec-erp-notice-board-8fe79b42278081728f0a",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:52:54.925Z",
-  "count": 4392,
+  "generatedAt": "2026-12-31T07:11:32.453Z",
+  "count": 4391,
   "entries": [
     {
       "t": "page",
@@ -33545,14 +33545,6 @@
       "sub": "admin · December 24, 2026",
       "to": "#/notices/gndec-erp-notice-board-8233941410fed5814686",
       "k": "admin administrator GNDEC ERP Notice Board"
-    },
-    {
-      "t": "notice",
-      "id": "gndec-homepage-e51db5ca3248617bf41b",
-      "title": "Tender Notice/s for Computers and Gym Machines (Last date extended up to 28.12.2026)",
-      "sub": "general · December 22, 2026",
-      "to": "#/notices/gndec-homepage-e51db5ca3248617bf41b",
-      "k": "general  GNDEC homepage"
     },
     {
       "t": "notice",
