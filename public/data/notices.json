@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-31T20:09:33.078Z",
+  "generatedAt": "2027-01-01T07:33:09.217Z",
   "notices": [
+    {
+      "id": "gndec-erp-notice-board-516ece6cb3bf401aca47",
+      "title": "The regular classes of all programmes for the even semeser of the Academic Session January-June, 2027 shall commence on January 07, 2027",
+      "date": "2027-01-01",
+      "displayDate": "January 1, 2027",
+      "url": "https://erp.gndec.ac.in/noticeboard/the-regular-classes-of-all-programmes-for-the-even-semeser-of-the-academic-session-january-june-2027-shall-commence-on-january-",
+      "author": "administrator",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "general"
+    },
     {
       "id": "gndec-homepage-4d1c7d9092321ae6aa5b",
       "title": "Fee Notice Jan. - Jun., 2027 (All Branches)",
@@ -227,16 +237,6 @@
       "date": "2026-09-28",
       "displayDate": "September 28, 2026",
       "url": "https://erp.gndec.ac.in/noticeboard/id-card-reminder-notice-28926",
-      "author": "administrator",
-      "source": "GNDEC ERP Notice Board",
-      "kind": "admin"
-    },
-    {
-      "id": "gndec-erp-notice-board-9f2f7ad280d5955ce69d",
-      "title": "Original Documents Uploading Reminder I 2026",
-      "date": "2026-09-22",
-      "displayDate": "September 22, 2026",
-      "url": "https://erp.gndec.ac.in/noticeboard/original-documents-collection-reminder-i-2026",
       "author": "administrator",
       "source": "GNDEC ERP Notice Board",
       "kind": "admin"
